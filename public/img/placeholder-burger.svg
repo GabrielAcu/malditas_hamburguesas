@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" fill="#121216" />
+  <circle cx="300" cy="200" r="130" stroke="#ff007f" stroke-opacity="0.35" stroke-width="3" />
+  <path d="M250 135L272 102L300 124L328 102L350 135H250Z" stroke="#ff007f" stroke-width="5" stroke-linejoin="round" fill="#ff007f" fill-opacity="0.25" />
+  <path d="M210 198C210 165 250 150 300 150C350 150 390 165 390 198H210Z" fill="#fbbf24" />
+  <rect x="200" y="206" width="200" height="22" rx="11" fill="#ff007f" />
+  <rect x="206" y="234" width="188" height="14" rx="7" fill="#f59e0b" />
+  <path d="M214 256H386C386 278 354 290 300 290C246 290 214 278 214 256Z" fill="#fbbf24" />
+  <text x="300" y="346" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="22" letter-spacing="4">MALDITAS HAMBURGUESAS</text>
+</svg>
